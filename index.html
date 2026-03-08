@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>world clock</title>
+    <style>
+        body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: black;
+  background-color: rgb(52, 197, 241);
+  font-size: 40px;
+  
+}
+button {
+  font-family: cursive;
+  
+}
+.clock{
+    font-size:70px;
+    font-family:monospace;
+    color:black;
+    /* background:#111; */
+    padding:20px 40px;
+    border-radius:10px;
+    box-shadow:0 0 20px #00ffcc;
+    font-family: cursive;
+
+}
+
+    </style>
+</head>
+<body>
+    <h1>Stop watch</h1>
+    <div>
+      <button id="start">Start</button>
+      <button id="stop">Stop</button>
+      <button id="reset">Reset</button>
+      <p id="display">0:00:00.00</p>
+    </div>    
+    <h2>World Clock</h2>
+
+<div class="clock" id="clock">
+    00:00:00
+    </div>
+    
+
+
+    <script src="./app.js"></script>
+</body>
+</html>
